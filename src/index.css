@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
